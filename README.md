@@ -9,7 +9,7 @@ Every output is a draft for review by a qualified practitioner. Not legal advice
 ## What's in this repository
 
 ```
-skills/lia-workflow/SKILL.md   the lia-workflow skill, thin setup version 0.1.4
+skills/lia-workflow/SKILL.md   the lia-workflow skill, thin setup version 0.1.5
 README.md                      this setup guide
 LICENSE                        terms for this repository
 ```
